@@ -1,5 +1,4 @@
 import Image from "next/image";
-import EmailText from "@/components/EmailText";
 import Link from "next/link";
 import { credit, mainNav, site } from "@/content/site";
 import { getServices, getSettings } from "@/lib/cms";
@@ -11,11 +10,11 @@ export default async function Footer() {
     <footer className="bg-aubergine pb-28 pt-20 text-ivory/80 md:pb-12">
       <div className="container-site">
         <div className="grid gap-14 lg:grid-cols-12">
-          <div className="lg:col-span-4">
+          <div className="lg:col-span-3">
             <Image src="/images/brand/logo-full-ivory.png" alt="Calm Restored Wellness, Private Concierge Mental Health Services" width={1330} height={580} className="h-auto w-[230px]" />
             <p className="mt-8 max-w-sm font-serif text-xl italic leading-snug text-ivory">{site.supportingLine}</p>
           </div>
-          <div className="grid gap-10 sm:grid-cols-3 lg:col-span-8">
+          <div className="grid gap-10 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)_auto] sm:gap-x-8 lg:col-span-9 lg:gap-x-10">
             <div>
               <h2 className="eyebrow eyebrow-plain mb-5 !text-gold-light">Explore</h2>
               <ul className="space-y-2.5 text-[0.95rem]">
@@ -48,7 +47,7 @@ export default async function Footer() {
                 </li>
                 <li>
                   <a href={settings.email.gmailHref} target="_blank" rel="noopener noreferrer" className="flex items-start gap-3 hover:text-ivory">
-                    <MailIcon className="mt-1 h-4 w-4 shrink-0 text-gold-light" /> <span className="min-w-0"><EmailText address={settings.email.address} /></span>
+                    <MailIcon className="mt-1 h-4 w-4 shrink-0 text-gold-light" /> <span className="whitespace-nowrap">{settings.email.address}</span>
                   </a>
                 </li>
                 <li className="flex items-start gap-3">

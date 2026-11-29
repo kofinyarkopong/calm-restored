@@ -127,4 +127,4 @@ export const longAccount = {
 };
 
 export const testimonialsNote =
-  "Shared with permission. Names and identifying details have been removed, and some accounts are lightly edited for length. Every person's experience is different, and these accounts do not guarantee a particular outcome.";
+  "Shared with permission. Names and identifying details have been removed. Every person's experience is different, and these accounts do not guarantee a particular outcome.";
