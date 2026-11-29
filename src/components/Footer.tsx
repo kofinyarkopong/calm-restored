@@ -23,6 +23,7 @@ export default async function Footer() {
                 {mainNav.map((n) => (
                   <li key={n.href}><Link className="link-underline hover:text-ivory" href={n.href}>{n.label}</Link></li>
                 ))}
+                <li><Link className="link-underline hover:text-ivory" href="/patient-experiences">Patient Experiences</Link></li>
                 <li><Link className="link-underline hover:text-ivory" href="/news">News</Link></li>
                 <li><Link className="link-underline hover:text-ivory" href="/private-psychiatrist-ghana">Private psychiatrist in Ghana</Link></li>
                 <li><Link className="link-underline hover:text-ivory" href="/privacy">Privacy Notice</Link></li>

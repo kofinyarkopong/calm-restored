@@ -4,6 +4,7 @@ import { createClient, type QueryParams } from "next-sanity";
 import { createImageUrlBuilder } from "@sanity/image-url";
 import { gardenVideo, images as localImages, type ImageKey, type SiteImage } from "@/config/images";
 import { faqs as localFaqs } from "@/content/faqs";
+import { testimonials as localTestimonials, type Testimonial } from "@/content/testimonials";
 import { services as localServices, type Service } from "@/content/services";
 import { site } from "@/content/site";
 import { apiVersion, dataset, isCmsConfigured, projectId } from "@/sanity/env";
@@ -164,6 +165,18 @@ export const getFaqs = cache(async (): Promise<{ q: string; a: string }[]> => {
   const docs = await query<{ q?: string; a?: string }[]>(`*[_type == "faq"] | order(order asc, _createdAt asc){ "q": question, "a": answer }`);
   const usable = docs?.filter((d): d is { q: string; a: string } => Boolean(d.q?.trim() && d.a?.trim()));
   return usable?.length ? usable : localFaqs;
+});
+
+/* ------------------------------------------------------------------ */
+/* Patient experiences                                                 */
+/* ------------------------------------------------------------------ */
+
+export const getTestimonials = cache(async (): Promise<Testimonial[]> => {
+  const docs = await query<(Omit<Testimonial, "full"> & { full?: string[] | null })[]>(
+    `*[_type == "testimonial" && defined(quote)] | order(order asc, _createdAt asc){ "id": _id, quote, attribution, context, full, "showOnHome": coalesce(showOnHome, false) }`,
+  );
+  if (!docs?.length) return localTestimonials;
+  return docs.map((d) => ({ ...d, attribution: d.attribution || "Patient", full: d.full?.filter(Boolean) ?? undefined }));
 });
 
 /* ------------------------------------------------------------------ */

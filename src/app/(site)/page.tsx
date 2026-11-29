@@ -7,14 +7,15 @@ import ContactSection from "@/components/ContactSection";
 import { ArrowRight, Ornament } from "@/components/Icons";
 import JsonLd from "@/components/JsonLd";
 import NewsCard from "@/components/NewsCard";
+import Testimonials from "@/components/Testimonials";
 import Photo from "@/components/Photo";
 import { site } from "@/content/site";
-import { getFaqs, getImage, getPosts, getServices, getSettings } from "@/lib/cms";
+import { getFaqs, getImage, getPosts, getServices, getSettings, getTestimonials } from "@/lib/cms";
 
 const d = (ms: number) => ({ "--delay": `${ms}ms` }) as React.CSSProperties;
 
 export default async function HomePage() {
-  const [settings, services, faqs, heroPortrait, latestPosts] = await Promise.all([getSettings(), getServices(), getFaqs(), getImage("heroPortrait"), getPosts(3)]);
+  const [settings, services, faqs, heroPortrait, latestPosts, testimonials] = await Promise.all([getSettings(), getServices(), getFaqs(), getImage("heroPortrait"), getPosts(3), getTestimonials()]);
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -323,6 +324,9 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Patient and family experiences */}
+      <Testimonials items={testimonials} />
 
       {/* News (only when articles have been published in the editor) */}
       {latestPosts.length > 0 && (
