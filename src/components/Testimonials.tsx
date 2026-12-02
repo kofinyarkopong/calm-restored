@@ -39,7 +39,7 @@ export default function Testimonials({ items }: { items: Testimonial[] }) {
               Experiences shared by <em className="font-light italic text-gold-light">patients and families.</em>
             </h2>
           </div>
-          <Link href="/patient-experiences" className="btn btn-outline-light reveal shrink-0">Read patient stories <ArrowRight /></Link>
+          <Link href="/patient-reviews" className="btn btn-outline-light reveal shrink-0">Read patient reviews <ArrowRight /></Link>
         </div>
 
         <figure className="reveal mt-14 max-w-4xl md:mt-20" style={d(100)}>

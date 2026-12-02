@@ -2,7 +2,7 @@ import { defineArrayMember, defineField, defineType } from "sanity";
 
 export const testimonial = defineType({
   name: "testimonial",
-  title: "Patient story",
+  title: "Patient review",
   type: "document",
   description: "Only publish experiences shared with the person's permission. Remove names, diagnoses, medicines and anything else that could identify them.",
   fields: [
@@ -19,7 +19,7 @@ export const testimonial = defineType({
     defineField({
       name: "full",
       title: "Full account (optional)",
-      description: "The longer version for the Patient Stories page. One box per paragraph.",
+      description: "The longer version for the Patient Reviews page. One box per paragraph.",
       type: "array",
       of: [defineArrayMember({ type: "text", rows: 4 })],
     }),

@@ -6,10 +6,10 @@ import { longAccount, testimonialsNote } from "@/content/testimonials";
 import { getTestimonials } from "@/lib/cms";
 
 export const metadata: Metadata = {
-  title: "Patient Stories",
+  title: "Patient Reviews",
   description:
-    "Stories and experiences shared by patients and families cared for by Dr Albert Sedohia, Specialist Psychiatrist, at Calm Restored Wellness in Accra, Ghana.",
-  alternates: { canonical: "/patient-experiences" },
+    "Reviews and experiences shared by patients and families cared for by Dr Albert Sedohia, Specialist Psychiatrist, at Calm Restored Wellness in Accra, Ghana.",
+  alternates: { canonical: "/patient-reviews" },
 };
 
 const d = (ms: number) => ({ "--delay": `${ms}ms` }) as React.CSSProperties;
@@ -20,7 +20,7 @@ export default async function PatientExperiencesPage() {
   return (
     <>
       <PageHero
-        eyebrow="Patient stories"
+        eyebrow="Patient reviews"
         title={<>In their <em className="font-light italic text-gold-light">own words.</em></>}
         intro={<p>Patients and families have kindly shared what their care has meant to them. Each account is shared with permission, with names and identifying details removed.</p>}
       />

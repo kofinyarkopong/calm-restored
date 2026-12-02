@@ -53,7 +53,7 @@ export const mainNav = [
   { href: "/about", label: "About Dr Sedohia" },
   { href: "/services", label: "Our Services" },
   { href: "/experience", label: "The Experience" },
-  { href: "/patient-experiences", label: "Patient Stories" },
+  { href: "/patient-reviews", label: "Patient Reviews" },
   { href: "/workplace", label: "Workplace" },
   { href: "/contact", label: "Contact" },
 ] as const;
