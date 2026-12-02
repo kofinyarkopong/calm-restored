@@ -21,7 +21,7 @@ const structure: StructureResolver = (S) =>
       S.listItem().title("Gallery and videos").id("media").child(S.document().schemaType("media").documentId("media").title("Gallery and videos")),
       S.divider(),
       S.listItem().title("Services").schemaType("service").child(S.documentTypeList("service").title("Services").defaultOrdering([{ field: "order", direction: "asc" }])),
-      S.listItem().title("Patient experiences").schemaType("testimonial").child(S.documentTypeList("testimonial").title("Patient experiences").defaultOrdering([{ field: "order", direction: "asc" }])),
+      S.listItem().title("Patient stories").schemaType("testimonial").child(S.documentTypeList("testimonial").title("Patient stories").defaultOrdering([{ field: "order", direction: "asc" }])),
       S.listItem().title("Questions (FAQs)").schemaType("faq").child(S.documentTypeList("faq").title("Questions (FAQs)").defaultOrdering([{ field: "order", direction: "asc" }])),
       S.divider(),
       S.listItem().title("Contact details").id("settings").child(S.document().schemaType("settings").documentId("settings").title("Contact details")),

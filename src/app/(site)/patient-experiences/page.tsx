@@ -6,9 +6,9 @@ import { longAccount, testimonialsNote } from "@/content/testimonials";
 import { getTestimonials } from "@/lib/cms";
 
 export const metadata: Metadata = {
-  title: "Patient Experiences",
+  title: "Patient Stories",
   description:
-    "Experiences shared by patients and families cared for by Dr Albert Sedohia, Specialist Psychiatrist, at Calm Restored Wellness in Accra, Ghana.",
+    "Stories and experiences shared by patients and families cared for by Dr Albert Sedohia, Specialist Psychiatrist, at Calm Restored Wellness in Accra, Ghana.",
   alternates: { canonical: "/patient-experiences" },
 };
 
@@ -20,7 +20,7 @@ export default async function PatientExperiencesPage() {
   return (
     <>
       <PageHero
-        eyebrow="Patient experiences"
+        eyebrow="Patient stories"
         title={<>In their <em className="font-light italic text-gold-light">own words.</em></>}
         intro={<p>Patients and families have kindly shared what their care has meant to them. Each account is shared with permission, with names and identifying details removed.</p>}
       />

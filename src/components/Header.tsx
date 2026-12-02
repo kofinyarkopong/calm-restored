@@ -94,13 +94,13 @@ export default function Header({ phone, location }: { phone: { display: string; 
           </Link>
 
           <nav aria-label="Main" className="hidden xl:block">
-            <ul className="flex items-center gap-7 2xl:gap-9">
+            <ul className="flex items-center gap-6">
               {mainNav.map((item) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
                     aria-current={isActive(item.href) ? "page" : undefined}
-                    className={`link-underline whitespace-nowrap py-1 text-[0.78rem] font-medium uppercase tracking-[0.16em] transition-colors ${
+                    className={`link-underline whitespace-nowrap py-1 text-[0.74rem] font-medium uppercase tracking-[0.12em] transition-colors ${
                       solid ? "text-plum-ink" : "text-ivory"
                     } ${isActive(item.href) ? "bg-[length:100%_1px]" : ""}`}
                   >
