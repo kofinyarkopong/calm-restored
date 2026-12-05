@@ -56,6 +56,17 @@ export const testimonials: Testimonial[] = [
     showOnHome: true,
   },
   {
+    id: "adult-support",
+    quote: "My motivation, action and overall quality of life have improved since we started working together. He is very professional yet warm and open.",
+    attribution: "Patient",
+    context: "Adult psychiatry",
+    full: [
+      "Dr Albert has been a great support for me through the past few months. I was referred to him by a friend, and though I had received a prior diagnosis elsewhere, I could not get the treatment and support I needed until Dr Albert was recommended to me.",
+      "My motivation, action and overall quality of life have improved since we started working together. He is very professional yet warm and open. I cannot recommend him enough to anyone who needs mental health assessment and support.",
+    ],
+    showOnHome: false,
+  },
+  {
     id: "gratitude",
     quote: "Your services have been great: good healthcare and friendly staff. You are God-sent.",
     attribution: "Patient",
